@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Builds
+.next/
+out/
+dist/
+build/
+.sanity/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment and secrets
+.env
+.env*.local
+.vercel/
+
+# Sanity typegen intermediate
+schema.json
+
+# OS / editor
+.DS_Store
+*.log
+.idea/
+.vscode/
